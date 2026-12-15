@@ -45,7 +45,6 @@ const davi = {
 
 <h2 align="center">Tech Stack</h2>
 
-<!-- Edit the comma-separated IDs after i= in each URL to update the icons. Update the alt text to match. -->
 <p align="center">
   <img width="490" src="https://skillicons.dev/icons?i=ts,js,py,cs,java,lua,dart,html,css" alt="TypeScript, JavaScript, Python, C#, Java, Lua, Dart, HTML, CSS" /><br>
   <img width="490" src="https://skillicons.dev/icons?i=react,nextjs,nodejs,dotnet,postgres,mysql,sqlite,git,github" alt="React, Next.js, Node.js, .NET, PostgreSQL, MySQL, SQLite, Git, GitHub" />
@@ -54,8 +53,8 @@ const davi = {
 <h2 align="center">GitHub Activity</h2>
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DaviRS0&amp;theme=github_dark" alt="Top languages by repository count" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DaviRS0&amp;theme=github_dark" alt="GitHub statistics for DaviRS0" />
+  <img width="300" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DaviRS0&amp;theme=github_dark" alt="Top languages by repository count" />
+  <img width="300" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DaviRS0&amp;theme=github_dark" alt="GitHub statistics for DaviRS0" />
 </p>
 
 <p align="center">
